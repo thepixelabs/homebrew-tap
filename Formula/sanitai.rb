@@ -5,21 +5,21 @@ class Sanitai < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/thepixelabs/sanitai/releases/download/v0.5.1/sanitai-0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "2536e16bee26e9077e371128236d0684ce1528a5ccd684c229723b07be1ac5fe"
+      url "https://github.com/thepixelabs/sanitai/releases/download/v0.6.1/sanitai-0.6.1-aarch64-apple-darwin.tar.gz"
+      sha256 "98a7a14dc6a4b20c489c8f7d81ab1472333339b52f62d101ab92a453643035e9"
     else
-      url "https://github.com/thepixelabs/sanitai/releases/download/v0.5.1/sanitai-0.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "8ee4ef669aac1d16385f9638f9cde703ff58d5ef742226fb6f6eb35d7f4633b0"
+      url "https://github.com/thepixelabs/sanitai/releases/download/v0.6.1/sanitai-0.6.1-x86_64-apple-darwin.tar.gz"
+      sha256 "3be09f6526874889c12c96fe6eb8c56fb41c109fc8152cc6d2d19a12d70a241c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/thepixelabs/sanitai/releases/download/v0.5.1/sanitai-0.5.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b70981fa7699c54e580184ad73fe23ba901465b7abaa65c9193095061d86f253"
+      url "https://github.com/thepixelabs/sanitai/releases/download/v0.6.1/sanitai-0.6.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c7dc6a71f7f39951080f4359f6faf06067167396cb61353d315be9ebb66a686f"
     else
-      url "https://github.com/thepixelabs/sanitai/releases/download/v0.5.1/sanitai-0.5.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0748760830368c748c62721934c8b453753034a1903d2adf88680f715021fb41"
+      url "https://github.com/thepixelabs/sanitai/releases/download/v0.6.1/sanitai-0.6.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8e52c0012f9e44b0b564d31442680389efef99ba4606d601e4b3a8836689c749"
     end
   end
 
