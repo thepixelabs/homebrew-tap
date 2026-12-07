@@ -5,21 +5,21 @@
 class Amnesiai < Formula
   desc "git your ai setup — backup and restore AI coding assistant configurations"
   homepage "https://amnesiai.pixelabs.net"
-  version "0.5.1"
+  version "0.6.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/thepixelabs/amnesiai/releases/download/v0.5.1/amnesiai_darwin_amd64.tar.gz"
-      sha256 "7ee33956286117757382c0d93640872b9a237b32c7dc68fc5ca8982f8710a217"
+      url "https://github.com/thepixelabs/amnesiai/releases/download/v0.6.0/amnesiai_darwin_amd64.tar.gz"
+      sha256 "f9cbf8d1c14d4a685920f5f839c845d458c8293bf762cade17c903a9026f86c5"
 
       def install
         bin.install "amnesiai"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/thepixelabs/amnesiai/releases/download/v0.5.1/amnesiai_darwin_arm64.tar.gz"
-      sha256 "97fbfd6c4d552b4cbe358a41db8446f21044554a8d35cb2ef4f8c5afb3ad1006"
+      url "https://github.com/thepixelabs/amnesiai/releases/download/v0.6.0/amnesiai_darwin_arm64.tar.gz"
+      sha256 "1a87290e6ed02779219becc19d94358aeb8c98053f5e2a2e6f51a6a3691a2470"
 
       def install
         bin.install "amnesiai"
@@ -30,8 +30,8 @@ class Amnesiai < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/thepixelabs/amnesiai/releases/download/v0.5.1/amnesiai_linux_amd64.tar.gz"
-        sha256 "0d5900b7df3155469e97094d4272d4c2d3b325576513a5b63978c109aed55c5e"
+        url "https://github.com/thepixelabs/amnesiai/releases/download/v0.6.0/amnesiai_linux_amd64.tar.gz"
+        sha256 "f0a4dea9e17e7a9d2975af365772b0d1958960e04187d864dd36f64913cbee53"
 
         def install
           bin.install "amnesiai"
@@ -40,8 +40,8 @@ class Amnesiai < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/thepixelabs/amnesiai/releases/download/v0.5.1/amnesiai_linux_arm64.tar.gz"
-        sha256 "258e1204c8fc3c19b947e178922e7a438c17d3cd37f8b9d62b0082cf349009ef"
+        url "https://github.com/thepixelabs/amnesiai/releases/download/v0.6.0/amnesiai_linux_arm64.tar.gz"
+        sha256 "54ad7434ea5ad20f260e50c7fbc5f20cde84da5e6c63225ffa68ab9ad6830dfe"
 
         def install
           bin.install "amnesiai"
