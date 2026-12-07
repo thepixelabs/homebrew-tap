@@ -18,7 +18,7 @@ brew tap thepixelabs/tap
 | kubecat | Cask | 0.2.2 | Incident-first Kubernetes desktop app with AI-powered operations | `brew install --cask thepixelabs/tap/kubecat` |
 | amnesiai | Formula | 0.5.1 | git your ai setup — backup and restore AI coding assistant configurations | `brew install thepixelabs/tap/amnesiai` |
 | rover-tui | Formula |  | SSH-friendly TUI session manager and AI agent launcher for your Mac | `brew install thepixelabs/tap/rover-tui` |
-| sanitai | Formula | 0.3.2 | Find secrets in your LLM chat history before someone else does | `brew install thepixelabs/tap/sanitai` |
+| sanitai | Formula | 0.6.1 | Find secrets in your LLM chat history before someone else does | `brew install thepixelabs/tap/sanitai` |
 
 <!-- END AUTO-GENERATED -->
 
